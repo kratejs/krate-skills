@@ -1,0 +1,4 @@
+interface:
+  display_name: "Krate Migration"
+  short_description: "Plan, port and verify an existing web app on Krate"
+  default_prompt: "Use $krate-migration to inspect my web app and identify the first working Krate migration step."
